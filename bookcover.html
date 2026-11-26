@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+    /* ================= 基础页面设置 ================= */
+    body {
+        margin: 0;
+        padding: 24px 12px;
+        text-align: center;
+        font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+        background-color: #eef3f8;
+        color: #333333;
+        line-height: 1.8;
+    }
+
+    /* ========== 作业规定 .page：只修改background-color的值，其余原样保留 ========== */
+    .page {
+        display: inline-block;
+        background-color: #E6F3FF;        /* 学号末位3：天空浅蓝 */
+        box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+        text-align: left;
+        max-width: 720px;
+    }
+
+    /* ========== ③ 并集选择器：所有标题 ========== */
+    h1, h2, h3, h4, h5, h6 {
+        font-family: Georgia, "Songti SC", "SimSun", serif;
+        color: #1f4e79;
+        letter-spacing: 2px;
+        margin: 20px 0 10px 0;
+    }
+
+    h1 {
+        font-size: 26px;
+        text-align: center;
+        border-bottom: 3px double #7fb2dc;
+        padding-bottom: 14px;
+    }
+
+    h2 { font-size: 21px; }
+    h3 { font-size: 18px; }
+
+    p { margin: 12px 0; }
+
+    /* ========== ⑥ 伪元素 ========== */
+    p::first-letter {
+        font-size: 1.7em;
+        font-weight: bold;
+        color: #c0392b;
+    }
+
+    div::first-line {
+        letter-spacing: 1px;
+        color: #1f4e79;
+    }
+
+    /* ========== ④ ID选择器 p#intro 重要提示，作业要求 ========== */
+    p#intro {
+        font-size: 19px;
+        font-weight: bold;
+        color: #b03a2e;
+        background-color: #fff3cd;
+        border-left: 6px solid #e6a23c;
+        padding: 10px 14px;
+    }
+
+    /* ========== 各区域统一左右内边距 ========== */
+    .header, .intro-area, .table-area, .links-area, .notice {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    /* ========== 表格样式 ========== */
+    table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 14px 0 6px 0;
+    }
+
+    th, td {
+        border: 1px solid #8fbfe6;
+        padding: 9px 12px;
+        text-align: left;
+        font-size: 15px;
+    }
+
+    th {
+        background-color: #cfe6f9;
+        color: #14405f;
+        font-weight: bold;
+    }
+
+    tr:nth-child(even) td {
+        background-color: #f4faff;
+    }
+
+    /* ========== ①后代选择器 div table a ========== */
+    div table a {
+        background-color: #eaf4ff;
+        border: 1px solid #a9cdea;
+        padding: 2px 8px;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    /* ========== ②链接伪类 LVHA顺序 ========== */
+    a:link {
+        color: #1f4e79;
+        text-decoration: none;
+    }
+    a:visited {
+        color: #6b4f8a;
+    }
+    a:hover {
+        color: #d35400;
+        text-decoration: underline;
+    }
+    a:active {
+        color: #c0392b;
+    }
+
+    /* ========== ⑤带类名的链接 shtur shturl【已修复】 ========== */
+    shtur {
+        color: #c0392b;
+        font-weight: bold;
+        font-size: 16px;
+    }
+    shturl {
+        color: #2874a6;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    /* ========== 页面链接区 ========== */
+    .links-area {
+        margin-top: 22px;
+    }
+    .links-area div {
+        margin: 8px 0;
+    }
+
+    /* ========== 底部公告区 ========== */
+    .notice {
+        margin-top: 26px;
+        padding-top: 12px;
+        border-top: 2px dashed #a9cdea;
+        font-size: 15px;
+        color: #444444;
+    }
+</style>
+</head><body>
+<div class="page">
+    <!-- ============ ①顶部标题区 ============ -->
+    <div class="header">
+        <h1>手工书皮制作工作坊 · Handmade Book Cover</h1>
+    </div>
+
+    <!-- ============ ②活动介绍区 ============ -->
+    <div class="intro-area">
+        <h2 id="intro">活动介绍</h2>
+
+        <p>手工书皮制作工作坊本学期正式开始招新！我们将一起把牛皮纸、棉麻布和蜡线，变成一本本独一无二的专属书皮。每一次折叠、缝合与压印，都是你与书之间的一次重新认识。</p>
+
+        <p>在这里，你会学到包角、压线、烫印等基础技巧，也会遇到一群热爱 craft 与纸质书的朋友。零基础完全不用担心，材料与工具由社团统一准备，你只需要带上自己想包的那一本书。</p>
+
+        <p>我们相信，一本书值得被温柔对待；而亲手为它做一件"外衣"，则是读者能给出的最朴素的心意。</p>
+
+        <p id="intro">重要提示：活动时间为每周三 19:00—21:00，地点在图书馆三层手作室；请提前十分钟签到，首次参加的同学请自备围裙和湿纸巾。</p>
+    </div>
+
+    <!-- ============ ③活动报名信息表格区 ============ -->
+    <div class="table-area">
+        <h3>本期材料与分工一览</h3>
+
+        <table>
+            <tr>
+                <th>材料名称</th>
+                <th>用途</th>
+                <th>数量</th>
+                <th>负责人</th>
+            </tr>
+            <tr>
+                <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">牛皮纸 A3</a></td>
+                <td>书皮主体</td>
+                <td>30 张</td>
+                <td>林小满</td>
+            </tr>
+            <tr>
+                <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">棉麻布</a></td>
+                <td>包角与内衬</td>
+                <td>15 米</td>
+                <td>周予安</td>
+            </tr>
+            <tr>
+                <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">蜡线</a></td>
+                <td>手工缝制</td>
+                <td>8 卷</td>
+                <td>陈屿</td>
+            </tr>
+            <tr>
+                <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">黄铜压印模</a></td>
+                <td>烫印书名</td>
+                <td>6 套</td>
+                <td>苏晚</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ============ ④页面链接区 ============ -->
+    <div class="links-area">
+        <div>
+            <!-- 查看往期活动照片：跳转到古筝社页面 -->
+            <a class="red" href="https://q111gif.github.io/liuyang1-0343-work2/liu-0343-work2.html">查看往期活动照片</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;
+            <!-- 在线咨询活动详情：不跳古筝社，保留原样 -->
+            <a class="blue" href="job3.html">在线咨询活动详情</a>
+        </div>
+    </div>
+
+    <!-- ============ ⑤底部公告区 ============ -->
+    <div class="notice">
+        公告一：本周工作坊因手作室设备检修暂停一次，请留意社团群通知，下周恢复正常。<br>
+        公告二：材料包按报名先后顺序发放，牛皮纸每人两张、蜡线每两人一卷，如需加料请于周三中午前登记。<br>
+        公告三：优秀作品将在图书馆一层展柜展出两周，欢迎带上朋友一起来围观。
+    </div>
+
+</div>
+</body>
+</html>
